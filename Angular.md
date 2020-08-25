@@ -44,3 +44,30 @@ Exemple :
 ```
 
 Dans l'exemple ci-dessous, l'objet carteMappingBean est alimenté avec la valeur de l'itération carte à chaque fois qu'elle a changée, car c'est la valeur qui a été renseignée dans la balise [ngValue]
+
+# Structural directives 
+
+## Liens utiles 
+[Documentation officielle](https://angular.io/guide/structural-directives)
+## NgContainer
+
+NgContainer n'est pas une directive mais un conteneur mis à la disposition par Angular pour regrouper plusieurs éléments. Quel est l'intérêt ? 
+Il arrive qu'on souhaite appliquer une directive à un regroupement d'éléments (un ngif par exemple), mais que ne souhaite pas rajouter un span ou div au risque de modifier la structure de la page. C'est là où ngContainer est à la rescousse. 
+
+Exemple : 
+
+Conditionally exclude a select option with ng-container
+
+```
+<div>
+  Pick your favorite hero
+  (<label><input type="checkbox" checked (change)="showSad = !showSad">show sad</label>)
+</div>
+<select [(ngModel)]="hero">
+  <ng-container *ngFor="let h of heroes">
+    <ng-container *ngIf="showSad || h.emotion !== 'sad'">
+      <option [ngValue]="h">{{h.name}} ({{h.emotion}})</option>
+    </ng-container>
+  </ng-container>
+</select>
+```
