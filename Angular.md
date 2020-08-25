@@ -22,6 +22,8 @@ ngModel peut être mapper dans un seul sens [] ou avec un double binding (banana
                 </div>
               </div>
 ```
+* ngModel est surtout utilisé pour faire le doubleDataBinding (Dans un seul sens, le binding normal [] suffit
+* Ne pas oublier de rajouter FormsModule
 
 ## Liens utiles 
 [Documentation officielle](https://angular.io/api/forms/NgModel#description)   
