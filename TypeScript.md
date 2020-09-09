@@ -109,10 +109,54 @@ function test(){
 * While var and let can be declared without being initialized, const must be initialized during declaration.
 
 ## arrow functions
+https://www.sitepoint.com/es6-arrow-functions-new-fat-concise-syntax-
+
+**Basic Syntax with Multiple Parameters (from MDN)**
+
+```javascript
+// (param1, param2, paramN) => expression
+
+// ES5
+var multiplyES5 = function(x, y) {
+  return x * y;
+};
+
+// ES6
+const multiplyES6 = (x, y) => { return x * y };
+```
+
+**Basic Syntax with One Parameter**
+
+```javascript
+//ES5
+var phraseSplitterEs5 = function phraseSplitter(phrase) {
+  return phrase.split(' ');
+};
+
+//ES6
+const phraseSplitterEs6 = phrase => phrase.split(" ");
+
+console.log(phraseSplitterEs6("ES6 Awesomeness"));  // ["ES6", "Awesomeness"]
+```
+
+No Parameters
+```javascript
+//ES5
+var docLogEs5 = function docLog() {
+    console.log(document);
+};
+
+//ES6
+var docLogEs6 = () => { console.log(document); };
+docLogEs6(); // #document... <html> ….
+```
 
 # Miscellaneous
 ## null, empty, Nan ...
+
 ## == and === 
+
+In one word, main difference between "==" and "===" operator is that formerly compares variable by making type correction e.g. if you compare a number with a string with numeric literal, == allows that, but === doesn't allow that, because it not only checks the value but also type of two variable, if two variables are not of the same type "===" return false, while "==" return true. 
 
 # Understanding sonarlint and eslint rules 
 
