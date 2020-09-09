@@ -210,6 +210,7 @@ docLogEs6(); // #document... <html> ….
 
 # Miscellaneous
 ## null, empty, Nan ...
+https://levelup.gitconnected.com/javascript-null-vs-undefined-2acda986f79f
 
 ## == and === 
 
