@@ -50,7 +50,64 @@ foo.split('').reverse().join('')
 Pay very close attention to those two function `split()` and `join()` because they are very useful. 
 
 ## Useful Array functions 
-### 
+### Filter
+
+Takes a predicate and returns an Array of all matching items.
+
+```javascript
+const numbers = [1, 2, 3, 4, 5]`
+const isEven = number => number % 2 === 0`
+const isLessThanZero = number => number < 0`
+numbers.filter(isEven) //=> [2, 4]`
+numbers.filter(isLessThanZero) //=> []`
+```
+
+### Find
+
+Takes a predicate and returns an Array of all matching items.
+
+```javascript
+const numbers = [1, 2, 3, 4, 5]
+const isEven = number => number % 2 === 0
+const isLessThanZero = number => number < 0
+numbers.find(isEven) //=> 2
+numbers.find(isLessThanZero) //=> undefined
+```
+
+### Returns boolean if it exists (includes/every/some)
+
+**.includes**
+takes an item and returns true if all items match.
+
+```javascript
+const numbers = [1, 2, 3, 4, 5]
+numbers.includes(2) //=> true
+numbers.includes(9) //=> false
+```
+
+**.every**
+
+takes a predicate and returns true if all items match.
+
+```javascript
+const numbers = [1, 2, 3, 4, 5]
+const isEven = number => number % 2 === 0
+const isGreaterThanZero = number => number > 0
+numbers.every(isEven) //=> false
+numbers.every(isGreaterThanZero) //=> true
+```
+
+**.some**
+
+takes a predicate and returns true if at least one items matches.
+
+```javascript
+const numbers = [1, 2, 3, 4, 5]
+const isEven = number => number % 2 === 0
+const isLessThanThanZero = number => number < 0
+numbers.some(isEven) //=> true
+numbers.some(isLessThanThanZero) //=> false
+```
 
 # JavaScript ES6 features
 https://2ality.com/2015/07/favorite-es6-features.html
