@@ -80,7 +80,34 @@ const pizzas = [...featured, 'veg pizza', ...specialty];
 console.log(pizzas); // 'Deep Dish', 'Pepperoni', 'Hawaiian', 'veg pizza', 'Meatzza', 'Spicy Mama', 'Margherita'
 ```
 
-## const and let
+## const and let (Var ruled before as King but was overthrown)
+
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Ffullstackfeed.com%2Fpart-2-var-vs-const-vs-let-modern-es6-javascript%2F&psig=AOvVaw1M3Qa9cGXOd2ZptSYV3cn2&ust=1599776164618000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOC5r-qM3esCFQAAAAAdAAAAABAD)
+
+
+`var` is globaly scoped where as `let` is block scoped and it is preferred over `var`. 
+**Since ES6 it is recommanded that we only use const and let declarations**. 
+
+Here are the main differences between let, var and const 
+
+* var declarations are globally scoped or function scoped while let and const are block scoped : Meaning that this will not work with let but will do with var 
+
+```javascript
+let number = 35;
+function test(){
+  console.log(number+1);
+}
+
+> test() // ReferenceError : letValue is not defined
+```
+
+
+* var variables can be updated and re-declared within its scope; 
+  let variables can be updated but not re-declared; 
+  const variables can neither be updated nor re-declared.
+* **While var variables are initialized with undefined, let and const variables are not initialized.**
+* While var and let can be declared without being initialized, const must be initialized during declaration.
+
 ## arrow functions
 
 # Miscellaneous
