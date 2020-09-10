@@ -109,6 +109,37 @@ numbers.some(isEven) //=> true
 numbers.some(isLessThanThanZero) //=> false
 ```
 
+### Map 
+
+Applies a function to every item in an array and return the new modified array
+
+```javascript
+const array = [1,2,3,4,5];
+const modifiedArray = array.map(Math.sqrt)
+console.log(modifiedArray);
+```
+
+### Reduce
+
+My understanding is that reduce takes an array and reduce it into a single value by applying a recursive function 
+
+```javascript
+/* this is our initial value i.e. the starting point*/
+const initialValue = 0;
+
+/* numbers array */
+const numbers = [5, 10, 15];
+
+/* reducer method that takes in the accumulator and next item */
+const reducer = (accumulator, item) => {
+  return accumulator + item;
+};
+
+/* we give the reduce method our reducer function
+  and our initial value */
+const total = numbers.reduce(reducer, initialValue)
+```
+
 # JavaScript ES6 features
 https://2ality.com/2015/07/favorite-es6-features.html
 
