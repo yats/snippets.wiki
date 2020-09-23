@@ -70,3 +70,30 @@ Conditionally exclude a select option with ng-container
   </ng-container>
 </select>
 ```
+
+# NgRouter 
+
+## forRoot and forChild 
+
+
+
+You can import this NgModule multiple times, once for each lazy-loaded bundle. However, only one Router service can be active. To ensure this, there are two ways to register routes when importing this module:
+
+The forRoot() method creates an NgModule that contains all the directives, the given routes, and the Router service itself.
+
+```typescript
+@NgModule({
+  imports: [RouterModule.forRoot(ROUTES)]
+})
+class MyNgModule {}
+```
+
+The forChild() method creates an NgModule that contains all the directives and the given routes, but does not include the Router service.
+
+```typescript
+@NgModule({
+  imports: [RouterModule.forChild(ROUTES)]
+})
+class MyNgModule {}
+```
+
