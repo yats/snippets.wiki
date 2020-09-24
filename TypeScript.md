@@ -247,6 +247,54 @@ https://levelup.gitconnected.com/javascript-null-vs-undefined-2acda986f79f
 
 In one word, main difference between "==" and "===" operator is that formerly compares variable by making type correction e.g. if you compare a number with a string with numeric literal, == allows that, but === doesn't allow that, because it not only checks the value but also type of two variable, if two variables are not of the same type "===" return false, while "==" return true. 
 
+# Function 
+
+## Declaring a function 
+
+> Usefule resources : [Toturial](https://www.typescriptlang.org/docs/handbook/functions.html)
+
+There are three ways to declare a function 
+
+**1. Named functions**
+
+```typescript
+function add(x, y) {
+  return x + y;
+}
+```
+ 
+**2. Anonymous function**
+
+```typescript
+// Anonymous function
+let myAdd = function (x, y) {
+  return x + y;
+};
+
+// or like the example below : There is no need to name the function since it wouldn't be used elsewhere
+
+setTimeout(function () {
+  console.log('Second')
+}, 0) // Which looks weird, but you shouldn't judge functions by their looks. 
+
+```
+ 
+**3. Arrow function**
+
+They look like an arrow. An addition of the ES6
+
+```Typescript 
+// (param1, param2, paramN) => expression
+
+// ES5
+var multiplyES5 = function(x, y) {
+  return x * y;
+};
+
+// ES6
+const multiplyES6 = (x, y) => { return x * y };
+```
+
 # Understanding sonarlint and eslint rules 
 
 # Resources 
