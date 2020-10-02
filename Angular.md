@@ -44,6 +44,29 @@ Exemple :
 
 Dans l'exemple ci-dessous, l'objet carteMappingBean est alimenté avec la valeur de l'itération carte à chaque fois qu'elle a changée, car c'est la valeur qui a été renseignée dans la balise [ngValue]
 
+## NgModel & bouton radio 
+
+Ci-dessous un exemple du ngModel avec le bouton radio. Le ngModel prend la valeur [value] du bouton radio selectionné 
+
+```
+                                <ng-template ngx-datatable-cell-template let-value="value" let-row="row">
+                                    <div class="form-check-inline">
+                                        <label class="form-check-label">
+                                            <input type="radio" class="form-check-input" [value]="true"  [disabled]="!enableModification"
+                                                [(ngModel)]="row.ticketSlaByTicketId.gtdSlaValid" (ngModelChange)="onchangeCheckRadio($event)"
+                                                id="Valider" name="checkRadio">Valider
+                                        </label>
+                                    </div> 
+                                    <div class="form-check-inline">
+                                        <label class="form-check-label">
+                                            <input type="radio" class="form-check-input" [value]="false"  [disabled]="!enableModification"
+                                                [(ngModel)]="row.ticketSlaByTicketId.gtdSlaValid" (ngModelChange)="onchangeCheckRadio($event)"
+                                                id="Annuler" name="checkRadio">Annuler
+                                        </label>
+                                    </div>
+                                </ng-template>
+                            </ngx-datatable-column>
+```
 # Structural directives 
 
 ## Liens utiles 
