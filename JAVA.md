@@ -45,6 +45,26 @@ The link above explains a lot. All the source code used is in the link below (Th
 
 https://github.com/joeyajames/Java/blob/master/Java%208%20Streams/JavaStreams.java
 
+# Lambda expressions and function reference
+
+Lambda expressions introduce functional programming to Java
+It introduced the possibility to define a standalone function objects that can be assigned to a variable or a value 
+
+```
+aBlockOfCode = public void method() {
+  System.out.println("New output");
+}
+```
+
+A lot of things can be ommitted here : the public, and the name and the name of the method. 
+The people of Java went even a step further and removed the return method; The java compiler is now smart enough to know the return type when using lambda expressions. 
+The code above becomes 
+
+```
+aBlockOfCode () -> {
+  System.out.println("New output");
+}
+```
 
 
 
