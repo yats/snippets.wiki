@@ -64,7 +64,10 @@ The main differences are:
 
 # Apt command
 
-https://linuxize.com/post/how-to-use-apt-command/
+* Stands for advanced package management tool. 
+* It helps you manage the packages (Softwares) under Debian and Ubuntu distribution. 
+* Thanks to apt, you get install, list, uninstall, upgrade...easily your packages (softwares)
+* You can find all the useful options related to this command here :  https://linuxize.com/post/how-to-use-apt-command/
 https://www.youtube.com/watch?v=X20QCZlOhzM
 
 # Linux directories explained
