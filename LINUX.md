@@ -61,3 +61,12 @@ The main differences are:
 * wget is released under a free software copyleft license (the GNU GPL). curl is released under a free software permissive license (a MIT derivate).
 * curl offers upload and sending capabilities. wget only offers plain HTTP POST support.
 * You can see more details at the following link: [Curl vs wGet](https://daniel.haxx.se/docs/curl-vs-wget.html)
+
+# Apt command
+
+https://linuxize.com/post/how-to-use-apt-command/
+https://www.youtube.com/watch?v=X20QCZlOhzM
+
+# Linux directories explained
+
+https://www.youtube.com/watch?v=X20QCZlOhzM
