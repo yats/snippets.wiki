@@ -72,4 +72,18 @@ https://www.youtube.com/watch?v=X20QCZlOhzM
 
 # Linux directories explained
 
-https://www.youtube.com/watch?v=X20QCZlOhzM
+https://www.youtube.com/watch?v=X20QCZlOhzM  
+https://www.youtube.com/watch?v=42iQKuQodW4
+
+![Linux directory structure](https://www.tecmint.com/wp-content/uploads/2013/09/Linux-Directory-Structure.jpeg)
+
+No need to remembers all of the folders, just remember the following : 
+* bin : where binaries are stored like (ls, cd, ...). You can find where each binary is stored by typing `which command`
+* sbin : system binaries that should only be used by the admin (like mount...)
+* root : the home directory for the root 
+* usr : multi-user directory. Where custom binaries are stored
+* home : You will find your personal folder (home/you) in this directory 
+* dev : contains files related to mounted devices 
+* etc : contains the configuration files 
+
+
