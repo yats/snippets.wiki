@@ -42,6 +42,17 @@ Exemple :
 </select>
 ```
 
+Pour renseigner la première valeur par défaut à null utiliser ngModel comme ceci : 
+
+```
+<select class="form-control form-control-sm" id="champGravite" (click)="graviteType_onClick()"
+                    [(ngModel)]="ticketCreationService.newTicketBean.gravityType">
+                    <option [ngValue]="null"></option>
+                    <option *ngFor="let graviteType of ticketService.listGravityDataProvider" [ngValue]="graviteType">{{
+                    graviteType.gravityTypeDesc }}</option>
+                  </select>
+```
+
 Dans l'exemple ci-dessous, l'objet carteMappingBean est alimenté avec la valeur de l'itération carte à chaque fois qu'elle a changée, car c'est la valeur qui a été renseignée dans la balise [ngValue]
 
 ## NgModel & bouton radio 
