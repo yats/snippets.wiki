@@ -86,4 +86,13 @@ No need to remembers all of the folders, just remember the following :
 * dev : contains files related to mounted devices 
 * etc : contains the configuration files 
 
+# Analyze command performances 
 
+You can use [hyperfine](https://github.com/sharkdp/hyperfine) by running for example 
+
+```
+$ git rev-parse HEAD >tip
+$ hyperfine --warmup=3 \
+  'git cat-file --batch <tip' \
+  'git cat-file --batch-check="%(objectsize:disk)" <tip'
+```
