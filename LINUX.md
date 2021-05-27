@@ -9,9 +9,6 @@
 - [Linux directories explained](#linux-directories-explained)
 - [Analyze command performances](#analyze-command-performances)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
-
 # Compress and uncompressed files 
 
 ## TAR command
