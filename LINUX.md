@@ -7,6 +7,8 @@
 - [Apt command](#apt-command)
 - [Linux directories explained](#linux-directories-explained)
 - [Analyze command performances](#analyze-command-performances)
+- [Find the current directory name inside a bash script](#find-the-current-directory-name-inside-a-bash-script)
+- [Bash scripting and notes](#bash-scripting-and-notes)
 
 # Compress and uncompressed files 
 
