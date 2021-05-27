@@ -107,7 +107,7 @@ $ hyperfine --warmup=3 \
 
 # Find the current directory name inside a bash script 
 
-You can use the dirname command which outputs the directory of the file provided as the first argument to the command.
+You can use the `dirname `command which outputs the directory of the file provided as the first argument to the command.  
 `$0` referes to the file in which the bash is executed 
 
 For more information, go to the following links : [Find the current directory](https://stackoverflow.com/questions/242538/unix-shell-script-find-out-which-directory-the-script-file-resides)   [dirname command in depth](https://en.wikipedia.org/wiki/Dirname)  [Meaning of $0](https://unix.stackexchange.com/questions/280454/what-is-the-meaning-of-0-in-the-bash-shell#:~:text=%240%20Expands%20to%20the%20name,the%20name%20of%20that%20file.)
