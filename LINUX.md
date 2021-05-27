@@ -116,3 +116,19 @@ For more information, go to the following links : [Find the current directory](h
 BASEDIR=$(dirname "$0")
 echo "$BASEDIR"
 ```
+
+# Bash scripting and notes 
+
+You can find all the important commands in the following link [Bach command cheatsheet](https://devhints.io/bash#conditionals)
+
+Here are some side notes : 
+
+## Difference between [ and [[ conditionals
+
+`if [ condition ]`
+
+[ is another name for the traditional test command. [ / test is a standard POSIX utility. All POSIX shells have it builtin (though that's not required by POSIX²). The test command sets an exit code and the if statement acts accordingly. Typical tests are whether a file exists or one number is equal to another.
+
+`if [[ condition ]]`
+
+This is a new upgraded variation on test¹ from ksh that bash, zsh, yash, busybox sh also support. This [[ ... ]] construct also sets an exit code and the if statement acts accordingly. Among its extended features, it can test whether a string matches a wildcard pattern (not in busybox sh).
