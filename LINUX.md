@@ -1,4 +1,16 @@
-# Introduction 
+# TOC
+
+- [Introduction](#introduction)
+- [Compress and uncompressed files](#compress-and-uncompressed-files)
+  * [TAR command](#tar-command)
+    + [Handy commands](#handy-commands)
+- [Wget vs curl](#wget-vs-curl)
+- [Apt command](#apt-command)
+- [Linux directories explained](#linux-directories-explained)
+- [Analyze command performances](#analyze-command-performances)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 # Compress and uncompressed files 
 
