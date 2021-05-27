@@ -134,3 +134,12 @@ Here are some side notes :
 `if [[ condition ]]`
 
 This is a new upgraded variation on test¹ from ksh that bash, zsh, yash, busybox sh also support. This [[ ... ]] construct also sets an exit code and the if statement acts accordingly. Among its extended features, it can test whether a string matches a wildcard pattern (not in busybox sh).
+
+## A nice way to ask for inputs 
+
+```
+    while [ "x$USER_CONSOLE" = "x" ] 
+    do
+        echo Veuillez renseigner l utilisateur CONSOLE: && read USER_CONSOLE
+    done
+```
