@@ -1,6 +1,5 @@
 # TOC
 
-- [Introduction](#introduction)
 - [Compress and uncompressed files](#compress-and-uncompressed-files)
   * [TAR command](#tar-command)
     + [Handy commands](#handy-commands)
@@ -104,4 +103,16 @@ $ git rev-parse HEAD >tip
 $ hyperfine --warmup=3 \
   'git cat-file --batch <tip' \
   'git cat-file --batch-check="%(objectsize:disk)" <tip'
+```
+
+# Find the current directory name inside a bash script 
+
+You can use the dirname command which outputs the directory of the file provided as the first argument to the command.
+`$0` referes to the file in which the bash is executed 
+
+For more information, go to the following links : [Find the current directory](https://stackoverflow.com/questions/242538/unix-shell-script-find-out-which-directory-the-script-file-resides)   [dirname command in depth](https://en.wikipedia.org/wiki/Dirname)  [Meaning of $0](https://unix.stackexchange.com/questions/280454/what-is-the-meaning-of-0-in-the-bash-shell#:~:text=%240%20Expands%20to%20the%20name,the%20name%20of%20that%20file.)
+
+```
+BASEDIR=$(dirname "$0")
+echo "$BASEDIR"
 ```
