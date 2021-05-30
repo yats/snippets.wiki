@@ -26,13 +26,14 @@ There are 3 types of entities :
 * General entity
 * Parameter
 
-**General entity**
+
+_**General entity**_
 
 Are sets of predefined variables used to allow writing of unauthorized characters by using their hexadecimal values 
 
-<img src="https://user-images.githubusercontent.com/1739845/120123258-b7a8f500-c1a5-11eb-9962-097ea066803b.png" alt="xml" width="250"/>
+<img src="https://user-images.githubusercontent.com/1739845/120123258-b7a8f500-c1a5-11eb-9962-097ea066803b.png" alt="xml" width="250"/>   
 
-**Parameter entity**
+_**Parameter entity**_
 
 Parameter entity are only allowed inside a DTD 
 
