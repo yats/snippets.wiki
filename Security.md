@@ -21,6 +21,20 @@ Entities are like variables that can be defined in a DTD (Document type definiti
 
 <img src="https://user-images.githubusercontent.com/1739845/120123132-03a76a00-c1a5-11eb-8652-754b01786302.png" alt="xml" width="250"/>
 
+There are 3 types of entities : 
+* Global entity (The one that we just saw)
+* General entity
+* Parameter
+
+**General entity**
+
+Are sets of predefined variables used to allow writing of unauthorized characters by using their hexadecimal values 
+
+<img src="https://user-images.githubusercontent.com/1739845/120123258-b7a8f500-c1a5-11eb-9962-097ea066803b.png" alt="xml" width="250"/>
+
+**Parameter entity**
+
+Parameter entity are only allowed inside a DTD 
 
 ## How to exploit XML vulnerability 
 
