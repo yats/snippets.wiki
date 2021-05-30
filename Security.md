@@ -2,7 +2,7 @@
 
 ## Some important notions about XML
 
-![image](https://user-images.githubusercontent.com/1739845/120118002-22e3ce80-c188-11eb-9288-d30441d477df.png)
+<img src="https://user-images.githubusercontent.com/1739845/120118002-22e3ce80-c188-11eb-9288-d30441d477df.png" alt="xml" width="200"/>
 
 ## How to exploit XML vulnerability 
 
