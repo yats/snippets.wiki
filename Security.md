@@ -60,6 +60,12 @@ Which once parsed, will look like this
 
 ![image](https://user-images.githubusercontent.com/1739845/120186117-fb821580-c20a-11eb-84c9-2230fb5934a0.png)
 
+### CDATA 
+
+CDATA stands for Character Data and it's a special syntax that helps you insert characters that will not be parsed by the xml parser 
+
+<img src="https://user-images.githubusercontent.com/1739845/120203657-dd72e000-c21f-11eb-94b1-d446a2c942d6.png" alt="xml" width="350"/> 
+
 ## How to exploit XML vulnerability 
 
 There are three types of XEE, mainly InBand, Error and OOB 
