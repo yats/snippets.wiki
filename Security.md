@@ -58,7 +58,7 @@ With parameter entities, you can fetch the content of a local file and use it to
 
 Which once parsed, will look like this 
 
-![image](https://user-images.githubusercontent.com/1739845/120185346-f83a5a00-c209-11eb-9f9a-1764be58a48a.png)
+![image](https://user-images.githubusercontent.com/1739845/120186117-fb821580-c20a-11eb-84c9-2230fb5934a0.png)
 
 ## How to exploit XML vulnerability 
 
@@ -83,6 +83,15 @@ Basically, it means that we can send request as a server by putting an url as th
 <img src="https://user-images.githubusercontent.com/1739845/120176373-19e21400-c1ff-11eb-981c-5dbfafe35153.png" alt="xml" width="350"/> 
 
 This is called a server side request forgery or SSRF for short
+
+### 3. Using paramter entities to pass url with correct parameter
+
+As we have seen before, you can user parameter entity to fetch information from a local file and then use them as a url parameter
+
+![image](https://user-images.githubusercontent.com/1739845/120199111-c8478280-c21a-11eb-876c-44a6cf33b22f.png)
+
+However, XML specification doesn't allow ssuch a thing. Parameter entity can only be used inside that data type definition.
+Nevethelss, there is a bypass to this limitation. 
 
 
 
