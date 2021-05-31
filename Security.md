@@ -43,6 +43,7 @@ The value of an entity can be fetch from external sources like a file, url or an
 
 <img src="https://user-images.githubusercontent.com/1739845/120168934-56117680-c1f7-11eb-8814-35790ac990df.png" alt="xml" width="250"/>  
 
+> :warning : If the content of the external source is similar to an XML syntax, the parse will throw an error
 
 
 
