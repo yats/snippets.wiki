@@ -91,9 +91,12 @@ As we have seen before, you can user parameter entity to fetch information from 
 ![image](https://user-images.githubusercontent.com/1739845/120199111-c8478280-c21a-11eb-876c-44a6cf33b22f.png)
 
 However, XML specification doesn't allow ssuch a thing. Parameter entity can only be used inside that data type definition.
-Nevethelss, there is a bypass to this limitation. 
+Nevethelss, there is a bypass to this limitation buy using an external DTD 
 
+<img src="https://user-images.githubusercontent.com/1739845/120202505-90dad500-c21e-11eb-8631-0c17744166ae.png" alt="xml"/> 
 
+Here is an example showing how to use external DTD to fetch data from an external resource 
 
+![image](https://user-images.githubusercontent.com/1739845/120202826-f62ec600-c21e-11eb-94f7-616a4ad93dc5.png)
 
 
