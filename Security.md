@@ -68,11 +68,7 @@ CDATA stands for Character Data and it's a special syntax that helps you insert 
 
 ## How to exploit XML vulnerability 
 
-There are three types of XEE, mainly InBand, Error and OOB 
-
 ### 1. Reading sensitive local files 
-
-<img src="https://user-images.githubusercontent.com/1739845/120175130-c58a6480-c1fd-11eb-95e9-f842497c571b.png" alt="xml" width="250"/> 
 
 The value of an entity can be fetch from external sources like a file, url or any uri by using the keyword `SYSTEM`
 
