@@ -39,5 +39,11 @@ Parameter entity are only allowed inside a DTD
 
 ## How to exploit XML vulnerability 
 
+The value of an entity can be fetch from external sources like a file, url or any uri by using the keyword `SYSTEM`
+
+<img src="https://user-images.githubusercontent.com/1739845/120168934-56117680-c1f7-11eb-8814-35790ac990df.png" alt="xml" width="250"/>  
+
+
+
 
 
