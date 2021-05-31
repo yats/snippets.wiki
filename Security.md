@@ -37,6 +37,29 @@ _**Parameter entity**_
 
 Parameter entity are only allowed inside a DTD 
 
+Data type definition can be stored in an external file (just like imports) 
+
+<img src="https://user-images.githubusercontent.com/1739845/120176967-cae8ae80-c1ff-11eb-81fe-ea571eeb6af4.png" alt="xml" width="350"/> 
+
+This is a useful feature as it allows to separate the data type definition from its structure. But It also a security breach. 
+ In fact, inside a DTD, you can use parameter entity to define an entity inside another one
+
+For example, the following code will be parsed 
+
+![image](https://user-images.githubusercontent.com/1739845/120183259-62053480-c207-11eb-9d53-8a84d63c93f1.png)
+
+And will turn to this once parsed : 
+
+![image](https://user-images.githubusercontent.com/1739845/120183421-95e05a00-c207-11eb-8911-a3cb075e70da.png)
+
+With parameter entities, you can fetch the content of a local file and use it to send data to an external URI just like the example below 
+
+![image](https://user-images.githubusercontent.com/1739845/120185286-e789e400-c209-11eb-9d3b-f2949f6cadf4.png)
+
+Which once parsed, will look like this 
+
+![image](https://user-images.githubusercontent.com/1739845/120185346-f83a5a00-c209-11eb-9f9a-1764be58a48a.png)
+
 ## How to exploit XML vulnerability 
 
 There are three types of XEE, mainly InBand, Error and OOB 
@@ -58,6 +81,8 @@ This way, you can read the content of a sensitive file like /etc/passwd.
 Basically, it means that we can send request as a server by putting an url as the remote source 
 
 <img src="https://user-images.githubusercontent.com/1739845/120176373-19e21400-c1ff-11eb-981c-5dbfafe35153.png" alt="xml" width="350"/> 
+
+This is called a server side request forgery or SSRF for short
 
 
 
