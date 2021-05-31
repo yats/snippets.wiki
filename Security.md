@@ -1,5 +1,10 @@
 # XEE (XML External Entity)
 
+## Useful resources 
+
+https://mohemiv.com/all/exploiting-xxe-with-local-dtd-files/  
+
+
 ## Some important notions about XML
 
 ### XML Structure and main rules
