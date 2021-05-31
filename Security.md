@@ -41,17 +41,24 @@ Parameter entity are only allowed inside a DTD
 
 There are three types of XEE, mainly InBand, Error and OOB 
 
-
-
-### 1. Inband : Reading sensitive local files 
+### 1. Reading sensitive local files 
 
 <img src="https://user-images.githubusercontent.com/1739845/120175130-c58a6480-c1fd-11eb-95e9-f842497c571b.png" alt="xml" width="250"/> 
 
 The value of an entity can be fetch from external sources like a file, url or any uri by using the keyword `SYSTEM`
 
-<img src="https://user-images.githubusercontent.com/1739845/120168934-56117680-c1f7-11eb-8814-35790ac990df.png" alt="xml" width="250"/>  
+<img src="https://user-images.githubusercontent.com/1739845/120168934-56117680-c1f7-11eb-8814-35790ac990df.png" alt="xml" width="250"/> 
+
+This way, you can read the content of a sensitive file like /etc/passwd.  
 
 > ⚠️ Warning : If the content of the external source is similar to an XML syntax, the parse will throw an error
+
+### 2. Server side request forgery 
+
+Basically, it means that we can send request as a server by putting an url as the remote source 
+
+<img src="https://user-images.githubusercontent.com/1739845/120176373-19e21400-c1ff-11eb-981c-5dbfafe35153.png" alt="xml" width="250"/> 
+
 
 
 
