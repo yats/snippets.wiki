@@ -47,7 +47,7 @@ There are three types of XEE, mainly InBand, Error and OOB
 
 The value of an entity can be fetch from external sources like a file, url or any uri by using the keyword `SYSTEM`
 
-<img src="https://user-images.githubusercontent.com/1739845/120168934-56117680-c1f7-11eb-8814-35790ac990df.png" alt="xml" width="250"/> 
+<img src="https://user-images.githubusercontent.com/1739845/120168934-56117680-c1f7-11eb-8814-35790ac990df.png" alt="xml" width="350"/> 
 
 This way, you can read the content of a sensitive file like /etc/passwd.  
 
@@ -57,7 +57,7 @@ This way, you can read the content of a sensitive file like /etc/passwd.
 
 Basically, it means that we can send request as a server by putting an url as the remote source 
 
-<img src="https://user-images.githubusercontent.com/1739845/120176373-19e21400-c1ff-11eb-981c-5dbfafe35153.png" alt="xml" width="250"/> 
+<img src="https://user-images.githubusercontent.com/1739845/120176373-19e21400-c1ff-11eb-981c-5dbfafe35153.png" alt="xml" width="350"/> 
 
 
 
