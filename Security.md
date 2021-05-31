@@ -39,7 +39,13 @@ Parameter entity are only allowed inside a DTD
 
 ## How to exploit XML vulnerability 
 
-### Reading sensitive files 
+There are three types of XEE, mainly InBand, Error and OOB 
+
+
+
+### 1. Inband : Reading sensitive local files 
+
+<img src="https://user-images.githubusercontent.com/1739845/120175130-c58a6480-c1fd-11eb-95e9-f842497c571b.png" alt="xml" width="250"/> 
 
 The value of an entity can be fetch from external sources like a file, url or any uri by using the keyword `SYSTEM`
 
