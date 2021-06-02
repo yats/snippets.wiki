@@ -106,4 +106,18 @@ Here is an example showing how to use external DTD to fetch data from an externa
 
 ![image](https://user-images.githubusercontent.com/1739845/120202826-f62ec600-c21e-11eb-94f7-616a4ad93dc5.png)
 
+# XSS (Cross site scripting)
 
+It basically means being able to execute your javascript code inside another website. 
+
+There are many ways to do it. The following game [Xss game](https://xss.pwnfunction.com/warmups/jefff/) let's you play with different use cases 
+
+Here is a breakdown of the usecases that I managed to understand 
+
+## Leverage the eventEmitter functionality to run a script with onload() call 
+
+![image](https://user-images.githubusercontent.com/1739845/120521560-db9a4f80-c3cc-11eb-87df-2f94287b57c6.png)
+
+## Exploit eval() function vulnerability 
+
+eval function let's you evaluate a string just like in bash scripts
