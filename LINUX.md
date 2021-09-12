@@ -143,3 +143,9 @@ This is a new upgraded variation on test¹ from ksh that bash, zsh, yash, busybo
         echo Veuillez renseigner l utilisateur CONSOLE: && read USER_CONSOLE
     done
 ```
+
+## set -e 
+
+set -e will make the bash script stops whenever there is an error. 
+
+set -e stops the execution of a script if a command or pipeline has an error - which is the opposite of the default shell behaviour, which is to ignore errors in scripts. Type help set in a terminal to see the documentation for this built-in command.
